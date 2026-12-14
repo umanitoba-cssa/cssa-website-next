@@ -1,5 +1,4 @@
 import BlockHeader from '@/components/block-header';
-import EventPageHeader from '@/components/event-page-header';
 import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 import SponsorCard from '@/components/sponsor-card';
@@ -20,7 +19,7 @@ export default function GameJam2026() {
             </div>
             <div className="container py-12 flex flex-col gap-12">
                 <BlockHeader title="Theme" />
-                <p>Find out at our opening ceremony!</p>
+                <p>This year&apos;s theme is &quot;Cosmos&quot;</p>
                 <BlockHeader title="Rules" />
                 <p>
                     Participants must follow our{' '}
@@ -113,7 +112,7 @@ export default function GameJam2026() {
                         className="w-full lg:w-1/2"
                     />
                 </div>
-                {/* <BlockHeader title="Award Winners" />
+                <BlockHeader title="Award Winners" />
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     {[
                         {
@@ -123,26 +122,21 @@ export default function GameJam2026() {
                         },
                         {
                             id: 2,
-                            src: '/img/game-jam/2026/awards/best-by-minority.png',
-                            alt: 'Best By Minority',
+                            src: '/img/game-jam/2026/awards/best-art-direction.png',
+                            alt: 'Best Art Direction',
                         },
                         {
                             id: 3,
-                            src: '/img/game-jam/2026/awards/best-game-environment.png',
-                            alt: 'Best Game Environment',
-                        },
-                        {
-                            id: 4,
                             src: '/img/game-jam/2026/awards/best-overall.png',
                             alt: 'Best Overall',
                         },
                         {
-                            id: 5,
-                            src: '/img/game-jam/2026/awards/best-solo-game.png',
+                            id: 4,
+                            src: '/img/game-jam/2026/awards/best-solo.png',
                             alt: 'Best Solo Game',
                         },
                         {
-                            id: 6,
+                            id: 5,
                             src: '/img/game-jam/2026/awards/most-promising-game.png',
                             alt: 'Most Promising Game',
                         },
@@ -160,7 +154,7 @@ export default function GameJam2026() {
                             />
                         </div>
                     ))}
-                </div> */}
+                </div>
                 <BlockHeader title="Resources" />
                 <ul>
                     <li>
