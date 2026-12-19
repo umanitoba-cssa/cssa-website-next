@@ -128,18 +128,6 @@ export const ExecProfiles = [
         year: '2026 - 2027',
     },
     {
-        name: 'Nishchay Kathuria',
-        pronouns: 'He/Him',
-        group: 'Exec',
-        position: 'Director of Student Affairs',
-        image: '/img/team/execs/nishchay.jpg',
-        image_silly: '/img/team/execs/nishchay-silly.jpg',
-        goals: 'I want to make CSSA feel more approachable and connected for students. Whether someone has a question, an idea, or just wants to meet more people in CS, I want them to feel like there’s a place for them here.',
-        interests_hobbies:
-            "I like building things, breaking them, and figuring out how to make them work again. If an idea stays in my head long enough, there's a good chance I'll try turning it into a project. I love cooking, watching the NBA, discovering new music, and keeping up with geopolitics, usually more than I probably need to.",
-        year: '2026 - 2027',
-    },
-    {
         name: 'Edith Hohner',
         pronouns: 'She/Her',
         group: 'Exec',
