@@ -103,9 +103,7 @@ export default function ProfileModal({
                                 <p className="text-sm text-gray-300 italic">{profile.pronouns}</p>
                             </div>
 
-                            {profile.description ? (
-                                <p className="text-sm mb-4">{profile.description}</p>
-                            ) : (
+                            {profile.interests_hobbies && profile.goals ? (
                                 <>
                                     <h3 className="text-2xl font-bold mb-1">Goals</h3>
                                     <p className="text-sm mb-4">{profile.goals}</p>
@@ -113,6 +111,12 @@ export default function ProfileModal({
                                         Interests and Hobbies
                                     </h3>
                                     <p className="text-sm mb-4">{profile.interests_hobbies}</p>
+                                </>
+                            ) : (
+                                <>
+                                    {profile.description && (
+                                        <p className="text-sm mb-4">{profile.description}</p>
+                                    )}
                                 </>
                             )}
 
